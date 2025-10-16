@@ -1,0 +1,18 @@
+body{
+MARGIN: 0px;
+padding: 0px;
+
+text-align: center;
+background-image: (C:\Users\ACER\Desktop\CALCULATOR\earth-from-space-uhd-4k-wallpaper.jpg);
+}
+h1{
+    font-size: 45px;
+}
+input{
+    width: 75px;
+    height: 34px;
+    font-size: 30px;
+    border-radius: 15px;
+    margin: 5px;
+
+}
